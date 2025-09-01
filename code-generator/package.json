@@ -1,0 +1,21 @@
+{
+  "name": "code-generator",
+  "version": "1.0.0",
+  "description": "A code generator application that uses jQuery and CSS to enhance user interface design.",
+  "main": "src/js/main.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "dependencies": {
+    "jquery": "^3.6.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "code",
+    "generator",
+    "jQuery",
+    "CSS"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
